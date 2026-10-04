@@ -1,0 +1,27 @@
+name: CRA release gate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  cra:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Syft
+        uses: anchore/sbom-action/download-syft@v0
+
+      - name: Install Grype
+        uses: anchore/scan-action/download-grype@v6
+
+      - name: Build cra-gate
+        run: go build -o /usr/local/bin/cra ./cmd/cra
+
+      - name: Scan shipped source tree
+        run: cra scan --target .
+
+      - name: Enforce release gate
+        run: cra check

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "controls": [
+    {
+      "id": "CRA-RISK",
+      "title": "Cybersecurity risk assessment",
+      "description": "Demo control",
+      "required": true,
+      "evidence": [".cra/evidence/risk-assessment.md"]
+    }
+  ]
+}

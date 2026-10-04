@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "name": "Demo Backup Server",
+  "manufacturer": "ACME GmbH",
+  "support_until": "2029-12-31",
+  "security": {
+    "contact": "security@example.com"
+  },
+  "gate": {
+    "block_at_severity": "high",
+    "require_clean_git": false
+  }
+}

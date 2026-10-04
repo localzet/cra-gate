@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "controls": [
+    {
+      "id": "CRA-RISK",
+      "title": "Cybersecurity risk assessment",
+      "description": "Document the product-specific cybersecurity risk assessment and assumptions.",
+      "required": true,
+      "evidence": [
+        ".cra/evidence/risk-assessment.md"
+      ]
+    },
+    {
+      "id": "CRA-CVD",
+      "title": "Coordinated vulnerability disclosure",
+      "description": "Document how external researchers/users can report vulnerabilities.",
+      "required": true,
+      "evidence": [
+        "SECURITY.md"
+      ]
+    },
+    {
+      "id": "CRA-UPDATES",
+      "title": "Security update process",
+      "description": "Document how security fixes are built, delivered, authenticated and communicated.",
+      "required": true,
+      "evidence": [
+        ".cra/evidence/security-updates.md"
+      ]
+    },
+    {
+      "id": "CRA-SECURE-DEFAULT",
+      "title": "Secure-by-default rationale",
+      "description": "Document important secure-default decisions for this product.",
+      "required": true,
+      "evidence": [
+        ".cra/evidence/secure-defaults.md"
+      ]
+    },
+    {
+      "id": "CRA-TEST",
+      "title": "Security verification",
+      "description": "Point to repeatable security tests or review evidence.",
+      "required": true,
+      "evidence": [
+        ".cra/evidence/security-testing.md"
+      ]
+    }
+  ]
+}
